@@ -1,0 +1,65 @@
+.header .container {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 15px;
+    max-width: 1440px;
+}
+
+.header {
+    border-bottom: 1px solid #e7e9fc;
+
+}
+
+.main-ul {
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-a-link {
+    display: block;
+    padding: 24px 0;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+}
+
+.main-a-link:hover,
+.main-a-link:focus,
+.email a:hover,
+.email a:focus,
+.phone a:hover,
+.phone a:focus {
+    color: #404bbf;
+}
+
+.adress {
+    margin-left: auto;
+}
+
+.adress-ul {
+    display: flex;
+
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.email {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
+
+.phone {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}

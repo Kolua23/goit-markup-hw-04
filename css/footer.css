@@ -1,0 +1,37 @@
+.footer {
+    background-color: #2e2f42;
+padding-top: 100px;
+padding-bottom: 100px;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.left {
+    width: 264px;
+    max-width: 264px;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #f4f4fd;
+}
+
+.footer .logo-icon {
+    padding-block: 0;
+    padding-inline: 0;
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.33333;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #f4f4fd;
+}
+
+.footer .logo-icon span {
+    color: #4d5ae5;
+}
