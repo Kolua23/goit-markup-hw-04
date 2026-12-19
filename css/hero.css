@@ -1,14 +1,20 @@
 .hero {
-    background: #2e2f42;
-padding-top: 188px;
-padding-bottom: 188px;
+    /* background: #2e2f42; */
+    
+    padding-top: 188px;
+    padding-bottom: 188px;
+}
+.hero-wrapper{
+    background-image: url(/images/hero/hero-bg.jpg) ;
+    background-size:cover; 
+    width: 1158px;
+ padding: 380px 40px 40px;
 }
 
-.hero .container {
+.hero .container .hero-wrapper {
     display: flex;
     align-items: center;
     flex-direction: column;
-    gap: 48px;
 }
 
 .hero-h1 {
@@ -28,6 +34,7 @@ padding-bottom: 188px;
 }
 
 .hero-btn {
+    margin-top: 48px;
     display: flex;
     align-items: center;
     justify-content: center;

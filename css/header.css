@@ -3,14 +3,9 @@
     align-items: center;
     margin: 0 auto;
     padding: 0 15px;
-    max-width: 1440px;
-}
-
-.header {
+    /* max-width: 1440px; */
     border-bottom: 1px solid #e7e9fc;
-
 }
-
 .main-ul {
     display: flex;
     gap: 40px;
@@ -26,6 +21,11 @@
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
+}
+.main-a-link:hover,
+.active {
+color: #404bbf;
+border-bottom:3px solid var(--ocean) ;
 }
 
 .main-a-link:hover,

@@ -14,11 +14,21 @@
     line-height: 1.11111;
     letter-spacing: 0.02em;
 }
+.feature-ul-icon{
+    border: 1px solid var(--light-slate);
+    border-radius: 4px;
+    width: 264px;
+    height: 112px;
+    background: var(--cloud);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
 
 .features-ul {
     display: flex;
-    /* justify-content: space-between; */
-    gap: 24px;
+      gap: 24px;
 }
 
 .features-ul-link {
@@ -27,7 +37,7 @@
 }
 
 .features-h3 {
- margin: 0 0 8px;
+ margin: 8px 0 8px;
  padding: 0;
     font-weight: 500;
     font-size: 20px;
