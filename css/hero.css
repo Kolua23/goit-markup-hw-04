@@ -5,10 +5,15 @@
     padding-bottom: 188px;
 }
 .hero-wrapper{
-    background-image: url(/images/hero/hero-bg.jpg) ;
-    background-size:cover; 
-    width: 1158px;
- padding: 380px 40px 40px;
+    background-image: url(../images/hero-bg.jpg) ;
+    background-repeat: no-repeat; 
+    background-position: center;
+
+}
+.container .hero-wrapper{
+    
+    width: 1440px;
+    padding: 380px 40px 40px;
 }
 
 .hero .container .hero-wrapper {
@@ -51,6 +56,9 @@
     line-height: 1.5;
     letter-spacing: 0.04em;
     color: #fff;
+     
+    transition: 250ms ;
+    transition-property: background-color ;
 }
 
 .hero-btn:hover,
