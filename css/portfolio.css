@@ -51,7 +51,7 @@ letter-spacing: 0.02em;
         0 1px 6px 0 rgba(46, 47, 66, 0.04);
     transition: box-shadow 250ms ease-in-out;
 }
-}
+
 .media:hover{
      box-shadow:
         0 2px 1px 0 rgba(46, 47, 66, 0.08),
