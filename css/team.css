@@ -40,24 +40,26 @@
     text-align: center;
 }
 
-.team-link .media {
-   box-shadow:
-        0 2px 1px 0 rgba(46, 47, 66, 0),
-        0 1px 1px 0 rgba(46, 47, 66, 0),
-        0 1px 6px 0 rgba(46, 47, 66, 0);
-    transition: box-shadow 250ms ease-in-out;
-    border-radius: 0 0 4px 4px;
-    width: 264px;
-    background: #fff;
-}
-.team-link:hover,
-.media:hover{
+.team-link{
+    box-shadow:
+         0 2px 1px 0 rgba(46, 47, 66, 0),
+         0 1px 1px 0 rgba(46, 47, 66, 0),
+         0 1px 6px 0 rgba(46, 47, 66, 0);
+         border-radius: 0 0 4px 4px;
+         width: 264px;
+         background: #fff;
+         
+        }
+        .team-link .media {
+            transition: box-shadow 250ms ease-in-out;
+        }
+.team-link:hover{
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
 
 }
 .link-a svg{
     color: #f4f4fd;
-    fill: "currentColor";
+    fill: currentColor;
 }
 
 .name {
@@ -91,12 +93,24 @@
     display: flex;
     align-items: center;
     justify-content: center;
-     color: #fff;  
+      box-shadow:
+        0 2px 1px 0 rgba(46, 47, 66, 0.04),
+        0 1px 1px 0 rgba(46, 47, 66, 0.08),
+        0 1px 6px 0 rgba(46, 47, 66, 0.04);
+    transition: box-shadow 250ms ease-in-out;
+     color: #f4f4fd;
      background-color: #4d5ae5; 
     transition: background-color 250ms ease-in-out;
 
 }
+.team-link:hover,
+.media:hover {
+    box-shadow:
+        0 2px 1px 0 rgba(46, 47, 66, 0.08),
+        0 1px 1px 0 rgba(46, 47, 66, 0.16),
+        0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
 .link-a:hover,
 .link-a:focus{
-     background-color: #31d0aa;
+      background-color: #404bbf;   
 }

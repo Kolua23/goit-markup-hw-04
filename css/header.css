@@ -30,7 +30,8 @@
     color: #404bbf;
    
 }
-.main-a-link .active::after{ 
+ .main-a-link.active::after
+{ 
      content: "";
     position: absolute;
     left: 0;
@@ -40,7 +41,6 @@
     border-radius: 2px;
     background-color: #4d5ae5;
 }
-.main-a-link
 
 .main-a-link .active
 {
