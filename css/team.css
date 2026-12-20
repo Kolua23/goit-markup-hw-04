@@ -42,14 +42,16 @@
 
 .team-link{
     box-shadow:
-         0 2px 1px 0 rgba(46, 47, 66, 0),
-         0 1px 1px 0 rgba(46, 47, 66, 0),
-         0 1px 6px 0 rgba(46, 47, 66, 0);
+         0 2px 1px 0 rgba(46, 47, 66, 0.04),
+        0 1px 1px 0 rgba(46, 47, 66, 0.08),
+        0 1px 6px 0 rgba(46, 47, 66, 0.04);
+          transition: box-shadow 250ms ease-in-out;
          border-radius: 0 0 4px 4px;
          width: 264px;
          background: #fff;
          
         }
+
         .team-link .media {
             transition: box-shadow 250ms ease-in-out;
         }
@@ -97,7 +99,7 @@
         0 2px 1px 0 rgba(46, 47, 66, 0.04),
         0 1px 1px 0 rgba(46, 47, 66, 0.08),
         0 1px 6px 0 rgba(46, 47, 66, 0.04);
-    transition: box-shadow 250ms ease-in-out;
+    /* transition: box-shadow 250ms ease-in-out; */
      color: #f4f4fd;
      background-color: #4d5ae5; 
     transition: background-color 250ms ease-in-out;
