@@ -40,23 +40,28 @@
     text-align: center;
 }
 
-.team-link {
-    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+.team-link .media {
+   box-shadow:
+        0 2px 1px 0 rgba(46, 47, 66, 0),
+        0 1px 1px 0 rgba(46, 47, 66, 0),
+        0 1px 6px 0 rgba(46, 47, 66, 0);
+    transition: box-shadow 250ms ease-in-out;
     border-radius: 0 0 4px 4px;
     width: 264px;
     background: #fff;
 }
-.team-link:hover{
+.team-link:hover,
+.media:hover{
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
 
 }
-a.link-a{
+.link-a svg{
     color: #f4f4fd;
     fill: "currentColor";
 }
 
 .name {
-     font-weight: 500;
+    font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
@@ -79,15 +84,19 @@ a.link-a{
     margin: 0;
       gap: 24px;
 }
-.link-a{
+.team .link-a{
     height: 40px;
     width: 40px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--iris);
+     color: #fff;  
+     background-color: #4d5ae5; 
+    transition: background-color 250ms ease-in-out;
+
 }
-.link-a:hover{
-    background: var(--ocean);
+.link-a:hover,
+.link-a:focus{
+     background-color: #31d0aa;
 }

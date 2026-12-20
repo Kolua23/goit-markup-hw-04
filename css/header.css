@@ -15,32 +15,35 @@
 }
 
 .main-a-link {
+    position: relative;
     display: block;
     padding: 24px 0;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
-     transition: color  250ms ease-out;
+     transition: color  250ms ease-in-out;
 }
-.main-a-link .active::after {
-    content: "";
+.main-a-link:hover,
+.main-a-link:focus {
+   
+    color: #404bbf;
+   
+}
+.main-a-link .active::after{ 
+     content: "";
     position: absolute;
     left: 0;
     bottom: 0;
-    width: 100%;           
+    width: 100%;
     height: 4px;
-    border-bottom: 2px solid #4d5ae5 ;
-    border-radius: 2px;    
- background-color: #4d5ae5; 
+    border-radius: 2px;
+    background-color: #4d5ae5;
 }
+.main-a-link
 
-.main-a-link:hover,
-.main-a-link:focus,
-.email a:hover,
-.email a:focus,
-.phone a:hover,
-.phone a:focus {
+.main-a-link .active
+{
     color: #404bbf;
 }
 
@@ -72,3 +75,13 @@
     color: #434455;
     transition: color 250ms;
   }
+.email a,
+.phone a {
+    transition: color 250ms ease-in-out;
+}
+.email a:hover,
+.email a:focus,
+.phone a:hover,
+.phone a:focus {
+    color: #404bbf;
+}
